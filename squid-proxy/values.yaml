@@ -39,7 +39,7 @@ hostname: chart-example.local
 proxy:
   realm: "Squid proxy"
   credentialRefreshInterval: "1 hour"
-  clientIpMaxConnections: 5
+  clientIpMaxConnections: 5 # Set to null to omit the Squid directive.
   allowedDestPorts:
     - 443
   allowedDestDomains:
