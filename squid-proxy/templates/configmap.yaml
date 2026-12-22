@@ -19,7 +19,9 @@ data:
 
     http_access deny all
     http_port 3128
+    {{- if ne .Values.proxy.clientIpMaxConnections nil }}
     client_ip_max_connections {{ .Values.proxy.clientIpMaxConnections }}
+    {{- end }}
     cache deny all
     access_log stdio:/dev/stdout
     logfile_rotate 0
